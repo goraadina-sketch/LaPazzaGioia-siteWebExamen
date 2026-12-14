@@ -1,0 +1,155 @@
+  /* ABOUT - MOBILE FIRST */
+
+.main-about {
+    background-color: var(--couleur-secondaire);
+    padding: clamp(139px, calc(91px + 15vw), 206px) 6% 50px;
+}
+
+
+/* INTRODUCTION  */
+.about-team-photo,
+.about-chef-photo,
+.about-service-photo {
+    width: 100%;
+    object-fit: cover;
+}
+
+.about-team-photo {
+   height: 337px;
+    object-position: 65% top;
+}
+
+.about-intro-text {
+    margin-top: 24px;
+}
+
+.about-intro-text h2,
+.specialties-intro h2{
+    font-family: var(--font-titre);
+    font-size: clamp(1.5rem, calc(1.32rem + 0.9vw), 1.75rem);
+    font-weight: 400;
+    line-height: 1.45;
+    margin:  0 0 28px;
+}
+
+.main-about p {
+    font-size: 1.0625rem;
+    line-height: 1.4;
+    margin: 0 0 1rem;
+}
+
+.about-chef-photo {
+    height: 500px;
+    object-position: center;
+    margin-top: 24px;
+}
+
+/* SPECIALTIES */
+
+.about-specialties-text {
+    margin-top: 50px;
+}
+
+.specialty {
+    margin-top: 70px;
+}
+
+.specialty h3 {
+    font-family: var(--font-titre);
+    font-size: clamp(1.375rem, calc(1.285rem + 0.45vw), 1.5rem);
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 0 0 32px;
+}
+
+.about-service-photo {
+    height: 500px;
+    object-position: 45% top ;
+    margin-top: 24px;
+}
+
+   /* ABOUT - TABLET */
+
+@media (min-width:768px) {
+    .main-about {
+        padding: calc(86px + 18vw) 0 36.3vw;
+    }
+
+    .about-intro,
+    .about-specialties {
+        display: flex;
+        align-items: flex-start;
+    }
+
+        /* INTRODUCTION */
+
+    .about-team-photo {
+        width: 50%;
+        aspect-ratio: 1 / 1.5;
+        object-position: 60% center;
+    }    
+
+    .about-intro-text {
+        width: 50%;
+        margin-top: 0;
+        padding: 6.25vw 11.5% 0 7.5%;
+    }
+
+    .about-intro-text h2,
+    .specialties-intro h2 {
+        font-size: calc(1rem + 1.5vw);
+        font-weight: 300;
+    }
+
+        /* SPECIALTIES */
+
+    .about-specialties {
+        flex-direction: row-reverse;
+        margin-top: 4vw;
+    }    
+
+    .about-chef-photo {
+        width: 50%;
+        height: auto;
+        aspect-ratio: 373 / 485;
+        margin-top: 0;
+    }
+
+    .about-specialties-text {
+        width: 50%;
+        margin-top: 0;
+        padding: 0 7.5% 0 11.5%;
+    }
+
+    .specialty h3 {
+        font-size: calc(0.9rem + 1.25vw);
+        font-weight: 300;
+    }
+
+         /* SERVICE PHOTO */
+
+      .about-service-photo {
+        width: 50%;
+        height: auto;
+        aspect-ratio: 373 / 600;
+      }   
+}
+
+   /* ABOUT - DESKTOP */
+
+@media (min-width:1025px) {
+
+    .main-about {
+        padding-top: 18.2vw;
+    }
+
+    .about-team-photo {
+        height: auto;
+        aspect-ratio: 1 / 1.15;
+        object-position: center;
+    }
+
+    .about-service-photo {
+        margin-top: 16vw;
+    }
+}

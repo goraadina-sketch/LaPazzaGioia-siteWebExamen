@@ -1,0 +1,98 @@
+ /* CATERING - MOBILE FIRST */
+
+.main-catering {
+    background-color: var(--couleur-secondaire);
+    padding: 140px 6% 4rem;
+}
+
+/*INTRODUCTION */
+
+.catering-intro h3 {
+    font-family: var(--font-titre);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 0 0 2.5rem;
+}
+
+.catering-intro a {
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+/*  PHOTOS  */
+
+.catering-photos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 2rem;
+}
+
+.catering-photos img {
+    width: 100%;
+    aspect-ratio: 282 / 444;
+    object-fit: cover;
+}
+
+/* CATERING - TABLETTE 768px  */
+
+@media (min-width:768px) {
+    .main-catering {
+        padding: 225px 0 6.5vw;
+    }
+
+    .catering-intro {
+        width: 41.5%;
+        margin-inline: auto;
+    }
+
+    
+    .catering-intro h3 {
+        font-size: 1.625rem;
+        margin-bottom: 2rem;
+    }
+
+    .catering-photos {
+        width: 84%;
+        margin: 3rem auto 0;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9vw;
+    }
+
+    .catering-photos img {
+        aspect-ratio: 288 / 486;
+    }
+}
+
+/*  CATERING - DESKTOP 1025px */
+
+@media (min-width:1025px) {
+    .main-catering {
+        padding-top: 210px;
+    }
+
+    .catering-intro h3 {
+        font-size: 1.75rem;
+    }
+
+    .catering-photos img {
+        aspect-ratio: 3 / 5;
+    }
+}
+
+/* CATERING - DESKTOP 1440px */
+
+@media (min-width:1440px) {
+    .main-catering {
+        padding-top: 265px;
+    }
+
+    .catering-intro h3  {
+        font-size: 1.875rem;
+    }
+
+    .catering-photos {
+        margin-top: 6vw;
+    }
+}

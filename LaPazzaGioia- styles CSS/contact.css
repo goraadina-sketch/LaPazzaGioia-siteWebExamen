@@ -1,0 +1,143 @@
+ /* CONTACT - MOBILE */
+
+.main-contact {
+    background-color: var(--couleur-secondaire);
+    text-align: center;
+    line-height: 1.4;
+}
+
+/* INFORMATIONS */
+.contact-info {
+    padding: 120px 6% 0;
+}
+
+.contact-info h2 {
+    font-family: var(--font-titre);
+    font-size: clamp(1.375rem,calc(1.2rem + 0.9vw), 2rem);
+    font-weight: 400;
+    margin: 34px 0 30px;
+}
+
+.contact-address {
+    font-style: normal;
+    margin-bottom: 20px;
+}
+
+.contact-address span {
+    display: block;
+}
+
+.contact-details a {
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+/* HORAIRES */
+
+.contact-hours {
+    padding: 54px 6% 54px;
+}
+
+.contact-hours h2 {
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.contact-hours p {
+    margin: 0 0 16px;
+}
+
+.contact-hours span {
+    display: block;
+}
+
+.contact-hours p span:first-child {
+    font-weight: 700;
+}
+
+.contact-saturday span:first-child {
+    margin-bottom: 18px;
+}
+
+/*  BOUTON RESERVATION  */
+
+.contact-book {
+    display: inline-block;
+    width: 136px;
+    padding: 14px 28px;
+    border: 2px solid currentColor;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+
+    margin-top: 28px;
+
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.contact-book:hover {
+    background-color: var(--couleur-texte);
+    color: var(--couleur-claire);
+    border-color: var(--couleur-texte);
+}
+
+/*  PHOTO  */
+
+.main-contact > img {
+    width: 100%;
+    height: max(382px, 56.25vw);
+    object-fit: cover;
+    object-position: 80% center;
+}
+
+/*  CONTACT - TABLETTE */
+@media (min-width:768px) {
+    .contact-info {
+        padding-top: 190px;
+    }
+
+    .contact-info h2 {
+        font-size: 1.5rem;
+    }
+
+    .contact-hours {
+        padding-bottom:  3.5vw;
+        padding-top: 44px;
+    }
+
+    .contact-book {
+        padding: 14px 16px;
+        font-size: 0.75rem;
+        letter-spacing: 1px;
+        white-space: nowrap;
+    }
+}
+
+/*  CONTACT - DESKTOP */
+
+@media (min-width:1025px) {
+    .main-contact {
+        font-size: clamp(1rem, 1.18vw, 1.125rem);
+    }
+
+    .contact-info {
+        padding-top: calc(62px + 11.1vw);
+    }
+
+    .contact-hours {
+        padding-top: 40px;
+        padding-bottom: 4vw;
+    }
+
+    .contact-hours h2 {
+        font-size: inherit;
+    }
+
+    .contact-book {
+        margin-top: 44px;
+        width: 134px;
+    }
+}
+

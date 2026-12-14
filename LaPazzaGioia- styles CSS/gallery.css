@@ -1,0 +1,61 @@
+/*  PAGE GALLERY -MOBILE */
+
+.restaurant-gallery {
+    background-color: var(--couleur-secondaire);
+
+    padding: 136px 6% 34px;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 11px;
+}
+
+.restaurant-gallery img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+/*  PAGE GALLERY - TABLETTE */
+
+@media (min-width:768px) {
+    .restaurant-gallery {
+        padding: 225px 8% 51px 12%;
+        grid-template-columns: repeat(2,1fr);
+        gap: 4.8vw 5vw;
+    }
+
+    .restaurant-gallery img:nth-child(1) {
+        order: 1;
+    }
+    .restaurant-gallery img:nth-child(2) {
+        order: 2;
+    }
+    .restaurant-gallery img:nth-child(3) {
+        order: 4;
+    }
+    .restaurant-gallery img:nth-child(4) {
+        order: 3;
+    }
+    .restaurant-gallery img:nth-child(5) {
+        order: 7;
+    }
+    .restaurant-gallery img:nth-child(6) {
+        order: 6;
+    }
+    .restaurant-gallery img:nth-child(7) {
+        order: 5;
+    }
+    .restaurant-gallery img:nth-child(8) {
+        order: 8;
+    }
+}
+
+/*  PAGE GALLERY - DESKTOP */
+
+@media (min-width:1025px) {
+    .restaurant-gallery{
+    padding-top: 209px;
+    }
+}

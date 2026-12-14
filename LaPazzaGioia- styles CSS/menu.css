@@ -1,0 +1,108 @@
+/*  PAGE MENU - MOBILE FIRST */
+
+.restaurant-menu {
+    padding-top: 163px;
+    padding-bottom: 35px;
+}
+
+.menu-title {
+    margin-bottom: 36px;
+}
+
+.menu-category summary {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    font-weight: 300;
+}
+
+.menu-dish h3 {
+    font-weight: 700;
+}
+
+.menu-dish ul {
+    padding-left: 36px;
+}
+
+.menu-dish li {
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.restaurant-photo.restaurant-photo-bottom {
+    height: 360px;
+}
+
+.restaurant-photo.restaurant-photo-bottom img {
+    object-position: center;
+}
+
+/*  PAGE MENU - TABLETTE  */
+
+@media (min-width:768px) {
+    .site-header {
+        padding-top: 46px;
+    }
+
+    .restaurant-menu {
+        padding-top: 225px;
+    }
+
+    .menu-title {
+        font-size: 1.8rem;
+        font-weight: 300;
+    }
+
+    .menu-category,
+    .menu-category:first-child {
+
+        border-color: rgba(43, 39, 37, 0.45);
+    }
+
+    .menu-category summary {
+        font-weight: 400;
+    }
+
+    .menu-dish h3 {
+        font-size: 0.9rem;
+    }
+
+    .menu-dish li {
+        font-size: 0.8rem;
+    }
+
+}
+
+
+/*  PAGE MENU - DESKTOP */
+@media (min-width: 1025px) {
+    .site-header {
+        height: clamp(140px, 12.5vw, 200px);
+        padding-top: 5px;
+    }
+
+    .restaurant-menu {
+        padding-top:clamp(212px, 18vw, 288px);
+        padding-bottom:clamp(68px, calc(19vw - 127px), 177px);
+    }
+
+    .menu-title {
+        font-size:clamp(2rem, 2.75vw, 2.75rem);
+        margin-bottom: clamp(46px, 4vw, 64px);
+    }
+
+    .menu-category summary {
+        font-size: clamp(1.35rem, 1.5vw, 1.5rem);
+        font-weight: 300;
+        padding-block: 32px;
+        line-height: 1.25;
+    }
+
+    .restaurant-photo.restaurant-photo-bottom {
+        height: clamp(450px, 43.5vw,700px);
+    }
+
+    .restaurant-photo.restaurant-photo-bottom img {
+        opacity: 0.85;
+        }
+
+}
